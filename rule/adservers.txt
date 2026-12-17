@@ -9,6 +9,11 @@
 !
 !
 !
+||admediacore.com^
+||adexchangeclear.com^
+||riskaudioblinked.com^
+||truthful-game.com^
+||bruisedpollution.com^
 ||grandiose-object.com^$third-party
 ||lvscpsmrt.com^
 ||bubblyrabbit.pro^
