@@ -1,21 +1,4 @@
 {
-  "rules": [
-    {
-      "domain": [
-        "tiebac.baidu.com"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "httpdns.baidu.com",
-        "httpdns.baidubce.com"
-      ]
-    },
-    {
-      "ip_cidr": [
-        "180.76.76.0/24"
-      ]
-    }
-  ],
+  "rules": [],
   "version": 2
 }
