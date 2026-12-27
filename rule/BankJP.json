@@ -1,4 +1,16 @@
 {
-  "rules": [],
+  "rules": [
+    {
+      "domain_suffix": [
+        "japannetbank.co.jp",
+        "jibunbank.co.jp",
+        "jp-bank.japanpost.jp",
+        "mizuhobank.co.jp",
+        "mufg.jp",
+        "resona-gr.co.jp",
+        "smbc.co.jp"
+      ]
+    }
+  ],
   "version": 2
 }
